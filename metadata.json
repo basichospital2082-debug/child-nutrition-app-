@@ -1,0 +1,8 @@
+{
+  "name": "Remix Child Nutrition Assessment Pro",
+  "description": "A bilingual mobile platform for health workers to manage child registration and nutritional assessments for children aged 0-59 months.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
